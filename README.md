@@ -7,7 +7,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4F46E5&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Developer;Laravel+%2B+Vue.js+Specialist;Building+Modern+Web+Applications;Clean+Code+%7C+Scalable+Architecture)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4F46E5&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Developer;Laravel+%2B+Vue.js+Specialist;Building+Modern+Web+Applications;Clean+Code+%7C+Scalable+Architecture;Problem+Solver)](https://git.io/typing-svg)
 
 </div>
 
@@ -17,20 +17,34 @@
 
 ```typescript
 const mohammed = {
-  name:     "Mohammed Awol",
-  role:     "Full Stack Developer",
-  location: "Ethiopia 🇪🇹",
-  focus:    "Building scalable web applications with clean architecture",
-  currentProject: "OSR Document Management System",
-  skills: {
-    backend:   ["PHP", "Laravel", "REST API", "JWT Auth", "MySQL"],
-    frontend:  ["Vue.js", "React", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"],
-    tools:     ["Git", "GitHub", "XAMPP", "Vite", "Composer", "NPM"],
-    practices: ["MVC", "SOLID", "Role-Based Access Control", "API Design"],
+  name:           "Mohammed Awol",
+  role:           "Full Stack Developer",
+  location:       "Ethiopia 🇪🇹",
+  yearsExperience: "2+ years",
+  focus:          "Building scalable web applications with clean architecture",
+  specialization: {
+    architecture:  "MVC, SOLID Principles, REST API Design",
+    authentication: "JWT, OAuth2, Role-Based Access Control (RBAC)",
+    workflows:     "Document Approval Systems, Business Process Automation",
   },
+  completedProjects: {
+    flagship:      "OSR Document Management System (DMS) - Production Ready",
+    features:      ["JWT Auth", "4-tier RBAC", "OCR Text Extraction", "Audit Trails", "Analytics Dashboard"],
+  },
+  currentFocus:   "Building diverse full-stack projects with modern tech stacks",
   availableForWork: true,
+  openToCollaboration: true,
 };
 ```
+
+---
+
+## 🎯 Key Achievements
+
+- ✅ **Delivered Production System** — Architected and launched OSR DMS with 4-tier RBAC and OCR capabilities
+- 📊 **Full-Stack Expertise** — End-to-end development from database design to responsive UI
+- 🔒 **Security Focus** — Implemented JWT authentication, approval workflows, and comprehensive audit trails
+- 🚀 **Active Developer** — Currently working on multiple diverse projects to expand technical depth
 
 ---
 
@@ -56,7 +70,7 @@ const mohammed = {
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
 </p>
 
-### Tools & Platforms
+### Tools & Practices
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -85,31 +99,52 @@ const mohammed = {
 
 <div align="center">
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| 🗂️ **[OSR Document Management System](https://github.com/mohammed-awol/dms)** | Full-stack DMS with role-based access, approval workflows, OCR, audit logs & real-time notifications | Laravel · Vue 3 · Tailwind · JWT · MySQL |
-| 🎨 **[My Portfolio](https://github.com/mohammed-awol/my-portfolio)** | Personal portfolio showcasing my projects and skills | HTML · CSS · JavaScript |
+| Project | Status | Description | Stack |
+|---------|--------|-------------|-------|
+| 🗂️ **[OSR Document Management System](https://github.com/mohammed-awol/dms)** | ✅ Completed | Production-ready DMS with role-based access, approval workflows, OCR, audit logs | Laravel · Vue 3 · Tailwind · JWT · MySQL |
+| 🎨 **[My Portfolio](https://github.com/mohammed-awol/my-portfolio)** | ✅ Completed | Professional portfolio showcasing work and expertise | HTML · CSS · JavaScript |
 
 </div>
 
 ### 🗂️ OSR Document Management System
-> A production-ready Document Management System built from the ground up.
+> A production-ready Document Management System built with enterprise-grade architecture.
 
+**Key Features:**
 - 🔐 **JWT Authentication** with Admin approval flow for new registrations
-- 👥 **4-tier RBAC** — Admin, Manager, Staff, Auditor
-- ✅ **Approval Workflow** — Draft → Submit → Review → Approve/Reject → Archive
+- 👥 **4-tier RBAC** — Admin, Manager, Staff, Auditor with granular permissions
+- ✅ **Multi-Stage Approval Workflow** — Draft → Submit → Review → Approve/Reject → Archive
 - 🔍 **OCR Text Extraction** — searchable content from PDFs & images via Tesseract
-- 📊 **Analytics Dashboard** — upload trends, storage stats, status breakdowns
-- 🕵️ **Full Audit Trail** — every action logged, CSV export
-- 📱 **Mobile Responsive** — beautiful UI on any device
+- 📊 **Analytics Dashboard** — upload trends, storage statistics, status breakdowns
+- 🕵️ **Full Audit Trail** — every action logged with timestamps, user tracking, CSV export
+- 📱 **Mobile Responsive** — beautiful UI on all devices
+- ⚡ **Performance Optimized** — efficient database queries, caching strategies
+
+**What I Learned:**
+- Enterprise architecture patterns and best practices
+- Complex permission and workflow management
+- OCR integration and text processing
+- Building scalable database schemas
+- User experience for complex business systems
 
 ### 🎨 My Portfolio
 > A professional portfolio website showcasing my work and expertise.
 
-- 📱 **Responsive Design** — works seamlessly on all devices
-- 🎯 **Project Showcase** — display your best projects
-- ✨ **Modern UI** — clean and professional design
-- 📧 **Contact Section** — easy way for potential clients to reach you
+- 📱 **Responsive Design** — seamlessly adapts to all screen sizes
+- 🎯 **Project Showcase** — highlights key projects and accomplishments
+- ✨ **Modern UI** — clean, professional, and engaging design
+- 📧 **Contact Section** — easy way for opportunities to reach you
+
+---
+
+## 💼 Current Work
+
+🔨 **Building Multiple Diverse Projects** — Currently developing several full-stack applications to:
+- Expand technical expertise across different domains
+- Explore emerging technologies and patterns
+- Build production-quality solutions with real-world impact
+- Master advanced architectural concepts
+
+*Projects kept private for NDA/confidentiality*
 
 ---
 
@@ -121,12 +156,44 @@ const mohammed = {
 
 ---
 
+## 🎓 Learning Path & Growth
+
+```
+Current Focus Areas:
+├── Advanced Laravel Patterns (Design Patterns, Microservices)
+├── Vue.js 3 Composition API & Advanced State Management
+├── Containerization (Docker & Docker Compose)
+├── Caching Strategies (Redis, Memcached)
+├── TypeScript for Type-Safe Applications
+├── API Testing & Quality Assurance
+└── DevOps & Deployment Pipelines
+```
+
+---
+
 ## 💡 What I'm Working On
 
-- 🔭 Currently building: **OSR Document Management System**
-- 🌱 Currently learning: **Docker · Redis · TypeScript**
-- 💬 Ask me about: **Laravel, Vue.js, REST API Design, RBAC**
-- 📫 Reach me at: **mohammedwol678@gmail.com**
+- 🔭 **Currently building:** Multiple full-stack projects across different domains
+- 🌱 **Currently learning:** Docker · Redis · TypeScript · Advanced Vue.js Patterns
+- 💬 **Ask me about:** Laravel, Vue.js, REST API Design, RBAC, Document Management Systems
+- 📫 **Reach me at:** mohammedwol678@gmail.com
+
+---
+
+## 📌 Developer Profile Summary
+
+<div align="center">
+
+| Metric | Details |
+|--------|---------|
+| **Experience** | 2+ years of professional full-stack development |
+| **Specialization** | Enterprise Web Applications, Document Management, RBAC Systems |
+| **Completed Projects** | 2 production-ready systems |
+| **Current Status** | Active developer, building multiple diverse projects |
+| **Preferred Stack** | Laravel + Vue.js + Tailwind CSS + MySQL |
+| **Code Philosophy** | Clean Code, SOLID Principles, Scalable Architecture |
+
+</div>
 
 ---
 
@@ -142,6 +209,10 @@ const mohammed = {
   <a href="mailto:mohammedwol678@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+</p>
+
+<p align="center">
+  <strong>💡 Always open to interesting projects, collaborations, and learning opportunities!</strong>
 </p>
 
 ---

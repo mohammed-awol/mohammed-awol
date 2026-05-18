@@ -88,6 +88,7 @@ const mohammed = {
 | Project | Description | Stack |
 |---------|-------------|-------|
 | 🗂️ **[OSR Document Management System](https://github.com/mohammed-awol/dms)** | Full-stack DMS with role-based access, approval workflows, OCR, audit logs & real-time notifications | Laravel · Vue 3 · Tailwind · JWT · MySQL |
+| 🎨 **[My Portfolio](https://github.com/mohammed-awol/my-portfolio)** | Personal portfolio showcasing my projects and skills | HTML · CSS · JavaScript |
 
 </div>
 
@@ -101,6 +102,14 @@ const mohammed = {
 - 📊 **Analytics Dashboard** — upload trends, storage stats, status breakdowns
 - 🕵️ **Full Audit Trail** — every action logged, CSV export
 - 📱 **Mobile Responsive** — beautiful UI on any device
+
+### 🎨 My Portfolio
+> A professional portfolio website showcasing my work and expertise.
+
+- 📱 **Responsive Design** — works seamlessly on all devices
+- 🎯 **Project Showcase** — display your best projects
+- ✨ **Modern UI** — clean and professional design
+- 📧 **Contact Section** — easy way for potential clients to reach you
 
 ---
 
